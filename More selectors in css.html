@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More selectors in css</title>
+    <style>
+       /* .box:first-child{
+            background-color: aqua;
+        } */
+        /* .box:nth-child(3){
+            background-color: blue;
+        } */
+
+        /* .boxes::first-line{
+            color:brown;
+        } */
+       .box:nth-last-child(2){
+            background-color: red;
+        }
+        ::selection{
+            color:red;
+            background-color: rgb(90, 133, 47);
+        }
+        .boxes::after{
+            content:"hello my name is ansh";
+            color:rgb(96, 96, 248);
+        }
+        .boxes::before{
+            content:"this is before text";
+            color:rgb(105, 105, 240);
+        }
+        .box::first-letter{
+            font-weight: bolder;
+            color:greenyellow;
+        }
+        input::placeholder{
+            color: blueviolet;
+            font-style: italic;
+        }
+
+    </style>
+</head>
+<body>
+<div class="boxes">
+<div class="box">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae consequuntur deserunt optio amet dolor non excepturi ratione libero fuga maxime obcaecati deleniti perspiciatis, numquam nemo, atque sapiente qui tenetur officia! 
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, vel tempora facere mollitia voluptatem maxime ratione consectetur dolorem neque, consequatur fugit dolor quis quasi cumque, nesciunt exercitationem. Eius, reiciendis non.
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, corrupti possimus ex quam quas vitae aut incidunt tenetur sequi ducimus illum at repellendus saepe aspernatur consectetur doloribus. Deleniti, ex ducimus?Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, nulla eaque reprehenderit provident consectetur quas recusandae architecto itaque dolor animi officiis deserunt debitis, vitae dolore nostrum commodi ullam sed autem.
+</div>
+<div class="box">hey i am box</div>
+<div class="box">hey i am box</div>
+</div>
+
+<input type="text" placeholder="enter your name">
+</body>
+</html>

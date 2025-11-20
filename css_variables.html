@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css-variables</title>
+    <style>
+/* global variable banate h jisme ek color jyada use ho rha h */
+        :root{
+            --color:rgb(11, 11, 236);
+            --seccolor:rgb(51, 51, 160);
+        }
+      .nav{
+        background-color:var(--color);
+     }
+     ul{
+       display: flex;
+       padding:14px;
+     }
+     ul li{
+        padding: 14px;
+        list-style: none;
+     }
+     p{
+       background-color: var(--seccolor);
+     }
+    </style>
+</head>
+<body>
+   <div class="nav">
+
+       <ul>
+           <li>Home</li>
+           <li>About</li>
+           <li>Contact</li>
+        </ul>
+    </div>
+   
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet sed quasi provident mollitia maiores eligendi, optio quia perferendis iusto neque at quod doloremque accusantium dignissimos vitae ex animi odio dolores laborum voluptate deserunt quidem nisi! Odio quos assumenda iusto inventore, harum cupiditate numquam laborum iste.</p>
+</body>
+</html>

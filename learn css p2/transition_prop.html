@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition-Property</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 80vh;
+            border: 2px solid;
+            background-color: antiquewhite;
+            /* transform: translatex(20%) translateY(30%); */
+        }
+        .box{
+            height: 50px;
+            width: 50px;
+            background-color: aquamarine;
+            border: 3px solid;
+             transform: translatex(400%) translateY(50%);
+             transition-property:transform ;
+             transition-duration:3s ;
+             transition-timing-function: cubic-bezier(0.43, 0.02, 0.11, 1.18) ;
+             transition-delay:1s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

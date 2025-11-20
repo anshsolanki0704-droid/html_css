@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css-position</title>
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .box{
+        border: 2px solid black ;
+        height: 443px;
+        width: 80vw;
+      margin: 3px;
+      padding: 3px;
+
+    }
+    .box1{
+background-color:rgb(65, 200, 200);
+height: 143px;
+position:sticky;
+top:0;
+    }
+    .box2{
+background-color: rgb(18, 144, 102);
+/* position: relative;
+top: 24px; */
+    }
+    .box3{
+background-color: rgb(143, 67, 214);
+/* position:absolute;
+top:0; */
+
+    }
+    .box4{
+background-color: burlywood;
+height: 143px;
+/* position:fixed;
+top:0;
+left: 26px; */
+    }
+    .parent{
+        height: 80vh;
+        width: 100vw;
+        border:5px solid purple;
+        margin: 48px;
+        padding: 24px;
+        /* position:absolute; */
+    }
+   </style>
+</head>
+<body>
+    <div class="parent">
+    
+    
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </div>
+</body>
+</html>

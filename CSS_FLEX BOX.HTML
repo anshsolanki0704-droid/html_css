@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-FLEXBOX</title>
+    <style>
+        .container {
+            display: flex;
+            height: 80vh;
+            border: 2px solid rgb(244, 82, 82);
+            margin: 10px;
+            padding: 5px;
+            /* align-items: center; */
+            justify-content: center;
+            /* flex-direction: column; */
+
+            /* wrap se mere content new line me adjust ho jta h */
+            /* flex-wrap: wrap; */
+            align-content: center;
+        }
+
+        .items {
+            height: 70px;
+            width: 50px;
+            border: 2px solid;
+            background-color: rgba(155, 79, 226, 0.964);
+            margin: 10px;
+        }
+
+        /* item ka order change hta h */
+        .order-1 {
+            order: 1;
+        }
+
+        .order-2 {
+            order: 2;
+        }
+
+        .item1 {
+            /* agar flex grow me jitna jyada no. utne dabbe ki space le leta h */
+            
+            /* flex-grow: 7; */
+
+            /* ye single item ko align krne me kaam aata h */
+            align-self:center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="items item1 order-1">1</div>
+        <div class="items "></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <!-- <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div>
+        <div class="items"></div> -->
+        <!-- <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div> -->
+        <!-- <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div> -->
+        <!-- <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div> -->
+        <!-- <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items"></div> -->
+    </div>
+</body>
+
+</html>
